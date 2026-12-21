@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "build": 1,
+  "version": "1.0.1",
+  "build": 2,
   "url": "https://raw.githubusercontent.com/aalasfer2026/mapjet/main/MapJet.apk",
-  "sha256": "897c06391d9fe62d749eb5db53af0ac2864b685ccaebc18aa13104fba1cef4dc",
-  "size": 27212616,
-  "changelog": "أول نسخة من MapJet — خرائط مصر والعالم",
+  "sha256": "51ee47d07da44c05b8dd8c10d0a3313fd3e0b46e7f0f42120784c6516e9da20f",
+  "size": 27214052,
+  "changelog": "إصلاح البحث وأقرب حاجة: لو خدمة الأماكن مشغولة التطبيق بيدور ببديل ويرجع بنتائج حقيقية بدل رسالة خطأ",
   "mandatory": false
 }
