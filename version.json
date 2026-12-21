@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "build": 3,
+  "version": "1.0.3",
+  "build": 4,
   "url": "https://raw.githubusercontent.com/aalasfer2026/mapjet/main/MapJet.apk",
-  "sha256": "5a6afd8d4019b7b25b960cf8052eeba79494e0a0efefa8aa419e64920d032336",
-  "size": 27247876,
-  "changelog": "إصلاح شامل: مباني واضحة على الخريطة و3D، بحث وأقرب حاجة أثبت، ملاحة وطريق أصح، أوفلاين مظبوط، تحديث بيظهر على طول، وشريط المصادر اتشال من على الخريطة",
+  "sha256": "cb8072a0ba9ff15f1f2fafc783cbf60c94ccd34ef6184eef91d936f95ca520a8",
+  "size": 27250096,
+  "changelog": "مباني حقيقية في شارعك ومصر كلها من Microsoft وGoogle عبر Overture، بتظهر مع الزوم و3D",
   "mandatory": false
 }
